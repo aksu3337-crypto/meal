@@ -1,0 +1,6 @@
+{
+  "name": "씨마스고등학교 급식",
+  "description": "한국 시간(KST) 기준으로 오늘 날짜의 급식, 주간 식단표, 그리고 칼로리 및 영양 성분을 계산할 수 있는 급식 동반자 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
